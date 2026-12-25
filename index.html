@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lịch Khai Giảng Đầu Năm 2027 — Yena Language Center | Tiếng Anh · Tiếng Hàn TOPIK · Tiếng Trung HSK</title>
+  <meta name="description" content="Lịch khai giảng đầu năm 2027 tại Trung tâm Ngoại ngữ Yena: Tiếng Anh Giao Tiếp, Tiếng Hàn TOPIK, Tiếng Trung HSK. Chọn ngày trên lịch và đăng ký giữ chỗ trực tuyến." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- STICKY HEADER -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo" aria-label="Yena Language Center">
+        <img src="assets/yena-logo.png" alt="Yena Language Center" />
+      </a>
+
+      <nav class="navbar__nav" id="main-nav">
+        <a href="#lich-khai-giang">Lịch khai giảng</a>
+        <a href="#giang-vien">Đội ngũ giảng viên</a>
+        <a href="#dang-ky">Đăng ký học</a>
+        <a href="#cam-nhan">Cảm nhận học viên</a>
+        <a href="#faq">Hỏi đáp</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <a href="tel:0901234567" class="navbar__hotline" id="nav-hotline">
+          📞 <span id="nav-hotline-text">0901 234 567</span>
+        </a>
+        <a href="#dang-ky" class="btn btn-cta btn-sm">Giữ chỗ ngay →</a>
+        <button type="button" class="mobile-toggle" id="mobile-toggle" aria-label="Mở menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO (BKE-inspired 2-column split + guidance card + centered bridge pill) -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero__grid">
+        <div>
+          <div class="hero__eyebrow">
+            <span class="yena-dots" aria-hidden="true">
+              <span class="d-cyan"></span>
+              <span class="d-gold"></span>
+              <span class="d-coral"></span>
+            </span>
+            <span>Khai giảng Khóa Xuân · Tháng 01 – 03/2027</span>
+          </div>
+          <h1 class="hero__title" id="hero-title">
+            Lịch khai giảng và các khóa học đầu năm 2027 tại Yena
+          </h1>
+          <p class="hero__subtitle" id="hero-subtitle">
+            Cập nhật liên tục lịch khai giảng các lớp Tiếng Anh Giao Tiếp, Tiếng Hàn TOPIK và Tiếng Trung HSK theo mô hình sĩ số nhỏ 10–14 học viên.
+          </p>
+          <div class="hero__pills">
+            <a href="#dang-ky" class="btn btn-outline btn-sm">🎧 Hướng dẫn ghi danh &amp; chọn lịch</a>
+            <button type="button" class="btn btn-outline btn-sm" id="hero-test-btn">📝 Test đầu vào miễn phí</button>
+          </div>
+        </div>
+
+        <!-- Right Card: "Bạn chưa biết bắt đầu từ đâu?" -->
+        <div class="guide-card">
+          <h2 class="guide-card__title">Bạn chưa biết bắt đầu từ đâu?</h2>
+          <p class="guide-card__desc">
+            Để lại SĐT và khung giờ bạn có thể học — Yena kiểm tra trình độ miễn phí 15 phút và xếp đúng lộ trình 2027 cho bạn.
+          </p>
+          <div class="guide-card__langs">
+            <span><i style="width:7px;height:7px;border-radius:50%;background:#7DCBD5;"></i> Tiếng Anh Giao Tiếp</span>
+            <span><i style="width:7px;height:7px;border-radius:50%;background:#E77B8A;"></i> Tiếng Hàn TOPIK</span>
+            <span><i style="width:7px;height:7px;border-radius:50%;background:#DEC96C;"></i> Tiếng Trung HSK</span>
+          </div>
+          <a href="#dang-ky" class="guide-card__btn">Đăng ký tư vấn ngay →</a>
+        </div>
+      </div>
+
+      <!-- Centered Pill Banner bridging into Schedule Hub -->
+      <div class="banner-bridge">
+        <div class="banner-bridge__pill">
+          <span class="yena-dots" aria-hidden="true">
+            <span class="d-cyan"></span>
+            <span class="d-gold"></span>
+            <span class="d-coral"></span>
+          </span>
+          <span>CÁC KHÓA HỌC SẮP KHAI GIẢNG ĐẦU NĂM 2027</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CORE INTERACTIVE 3-COLUMN SCHEDULE HUB (Inspired by bke.edu.vn/lich/) -->
+  <section class="schedule-hub" id="lich-khai-giang">
+    <div class="hub-wrap">
+      <!-- Top Filter Chips with Live Count Badges -->
+      <div class="filter-chips" id="filter-chips" role="group" aria-label="Lọc khóa học">
+        <!-- Rendered by app.js -->
+      </div>
+
+      <!-- 3-Column Hub Grid -->
+      <div class="hub-grid">
+        <!-- LEFT COLUMN: Sticky Interactive Mini-Calendar -->
+        <aside class="cal-card" aria-label="Lịch khai giảng theo tháng">
+          <div class="cal-head">
+            <div>
+              <h2 class="cal-title" id="cal-month-title">Tháng 01/2027</h2>
+              <p class="cal-sub" id="cal-month-sub">5 lớp khai giảng trong tháng</p>
+            </div>
+            <div class="cal-nav">
+              <button type="button" id="cal-prev" aria-label="Tháng trước">‹</button>
+              <button type="button" id="cal-next" aria-label="Tháng sau">›</button>
+            </div>
+          </div>
+
+          <div class="cal-weekdays">
+            <span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span>
+            <span class="is-wknd">T7</span><span class="is-wknd">CN</span>
+          </div>
+
+          <div class="cal-days" id="cal-days">
+            <!-- Rendered by app.js -->
+          </div>
+
+          <!-- Quick Month Switcher for Q1 2027 -->
+          <div class="cal-quick-months" id="cal-quick-months">
+            <button type="button" class="cal-month-btn is-active" data-ym="2027-01">T01/2027</button>
+            <button type="button" class="cal-month-btn" data-ym="2027-02">T02 · Sau Tết</button>
+            <button type="button" class="cal-month-btn" data-ym="2027-03">T03/2027</button>
+          </div>
+
+          <div class="cal-legend">
+            <span><i style="background: var(--yena-cyan);"></i> Tiếng Anh</span>
+            <span><i style="background: var(--yena-coral);"></i> Tiếng Hàn TOPIK</span>
+            <span><i style="background: var(--yena-gold);"></i> Tiếng Trung HSK</span>
+          </div>
+        </aside>
+
+        <!-- CENTER COLUMN: Monthly Horizontal Class Feed -->
+        <main>
+          <div class="feed-head">
+            <div>
+              <h3 class="feed-head__title" id="feed-title">Tháng 01/2027</h3>
+              <p class="feed-head__sub" id="feed-sub">Bấm vào ngày có chấm màu trên lịch để xem riêng ngày đó</p>
+            </div>
+            <button type="button" class="btn btn-ghost-teal btn-sm is-hidden" id="reset-day-btn">
+              ← Xem cả tháng
+            </button>
+          </div>
+
+          <div class="class-feed" id="class-feed">
+            <!-- Horizontal Class Cards rendered by app.js -->
+          </div>
+
+          <div class="next-month-wrap" id="next-month-wrap">
+            <!-- "Tháng 02/2027 có thêm X lớp ->" rendered by app.js -->
+          </div>
+
+          <!-- BKE-style "Sắp mở lịch" Dashed Card -->
+          <div class="tbd-card">
+            <div>
+              <span class="tbd-card__badge">Sắp mở lịch · Yêu cầu riêng</span>
+              <h4>Lớp 1 kèm 1 &amp; Khóa Cấp tốc Doanh nghiệp 2027</h4>
+              <p>Chưa có lịch khai giảng cố định — sắp xếp linh hoạt theo khung giờ rảnh của bạn.</p>
+            </div>
+            <button type="button" class="btn btn-outline btn-sm" id="tbd-reg-btn">
+              Đăng ký nhận lịch sớm →
+            </button>
+          </div>
+        </main>
+
+        <!-- RIGHT COLUMN: Next-Wave Upcoming Sidebar & Quick Register -->
+        <aside class="side-stack">
+          <div class="side-card">
+            <h3 class="side-card__title" id="side-list-title">Khai giảng đợt tiếp theo</h3>
+            <p class="side-card__sub" id="side-list-sub">Bấm vào lớp để chuyển nhanh tới tháng tương ứng</p>
+            <div class="mini-list" id="side-mini-list">
+              <!-- Compact date-box rows rendered by app.js -->
+            </div>
+          </div>
+
+          <div class="side-cta-card">
+            <span class="yena-dots" aria-hidden="true">
+              <span class="d-cyan"></span>
+              <span class="d-gold"></span>
+              <span class="d-coral"></span>
+            </span>
+            <h4>Ưu đãi Khai Xuân 2027</h4>
+            <p>Đăng ký giữ chỗ trước ngày 15/01/2027 để nhận trọn gói ưu đãi đầu năm:</p>
+            <ul>
+              <li>✓ Giảm ngay <strong>15% học phí</strong></li>
+              <li>✓ Miễn phí Test đầu vào 1:1</li>
+              <li>✓ Tặng trọn bộ giáo trình in màu</li>
+              <li>✓ Giảm thêm 5% khi rủ bạn học cùng</li>
+            </ul>
+            <a href="#dang-ky" class="btn btn-cta btn-sm" style="width:100%;">Giữ suất ưu đãi ngay →</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTRUCTORS SECTION (BKE "Người giảng" 4-Col Grid + Bio Modal) -->
+  <section class="section" id="giang-vien">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">
+          <span class="yena-dots" aria-hidden="true">
+            <span class="d-cyan"></span>
+            <span class="d-gold"></span>
+            <span class="d-coral"></span>
+          </span>
+          <span>Đội ngũ học thuật</span>
+        </div>
+        <h2 class="sec-title">Giảng viên đồng hành tại Yena</h2>
+        <p class="sec-desc">
+          Bấm <strong>Giới thiệu</strong> để xem hồ sơ chi tiết và lọc nhanh toàn bộ lịch khai giảng 2027 của từng thầy cô.
+        </p>
+      </div>
+
+      <div class="instructors-grid" id="instructors-grid">
+        <!-- Rendered by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- INLINE REGISTRATION FORM SECTION (GOOGLE SHEETS INTEGRATED) -->
+  <section class="section section--hub" id="dang-ky">
+    <div class="container reg-grid">
+      <div class="reg-info">
+        <span class="yena-dots" aria-hidden="true">
+          <span class="d-cyan"></span>
+          <span class="d-gold"></span>
+          <span class="d-coral"></span>
+        </span>
+        <h2>Đăng ký học &amp; chọn khung lịch phù hợp</h2>
+        <p>
+          Điền thông tin bên cạnh, dữ liệu được lưu tự động vào hệ thống Google Sheets của Yena. Tư vấn viên sẽ liên hệ qua SĐT/Zalo trong 15–30 phút để xác nhận suất học.
+        </p>
+
+        <ul class="reg-steps">
+          <li>
+            <span class="num">1</span>
+            <span>Chọn khóa học bạn quan tâm và tích 1 hoặc nhiều khung giờ có thể học</span>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <span>Nhận lịch kiểm tra đầu vào miễn phí (Online hoặc tại cơ sở Yena)</span>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <span>Xếp lớp đúng trình độ khai giảng đầu năm 2027 &amp; nhận ưu đãi học phí</span>
+          </li>
+        </ul>
+
+        <div class="contact-box" id="reg-contact-box">
+          <!-- Rendered from config.js -->
+        </div>
+      </div>
+
+      <div class="form-card" id="inline-form-card">
+        <div class="form-card__head">
+          <h3 class="form-card__title">Phiếu đăng ký giữ chỗ 2027</h3>
+          <button type="button" class="sheet-pill" id="sheet-status-pill" title="Xem bảng mô phỏng Google Sheets">
+            ● Chế độ Demo (Xem bảng lưu)
+          </button>
+        </div>
+
+        <form id="inline-registration-form" data-reg-form novalidate>
+          <div class="form-row-2">
+            <div class="f-group">
+              <label for="in-fullName">Họ và tên <span class="req">*</span></label>
+              <input type="text" id="in-fullName" name="fullName" class="f-control" placeholder="VD: Nguyễn Thị Minh Anh" required />
+              <span class="f-err">Vui lòng nhập họ và tên học viên.</span>
+            </div>
+
+            <div class="f-group">
+              <label for="in-phone">Số điện thoại / Zalo <span class="req">*</span></label>
+              <input type="tel" id="in-phone" name="phone" class="f-control" placeholder="VD: 0912 345 678" required />
+              <span class="f-err">Vui lòng nhập SĐT hợp lệ (10 số).</span>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="f-group">
+              <label for="in-course">Khóa học đăng ký <span class="req">*</span></label>
+              <select id="in-course" name="course" class="f-control" required></select>
+              <span class="f-err">Vui lòng chọn khóa học quan tâm.</span>
+            </div>
+
+            <div class="f-group">
+              <label for="in-email">Email (không bắt buộc)</label>
+              <input type="email" id="in-email" name="email" class="f-control" placeholder="VD: minhanh@gmail.com" />
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label>Hình thức học mong muốn</label>
+            <div class="mode-pills">
+              <div class="mode-pill">
+                <input type="radio" id="in-mode-off" name="studyMode" value="Học tại lớp (Offline)" checked />
+                <label for="in-mode-off">Học tại lớp</label>
+              </div>
+              <div class="mode-pill">
+                <input type="radio" id="in-mode-zoom" name="studyMode" value="Học qua Zoom (Online)" />
+                <label for="in-mode-zoom">Học qua Zoom</label>
+              </div>
+              <div class="mode-pill">
+                <input type="radio" id="in-mode-flex" name="studyMode" value="Linh hoạt cả hai" />
+                <label for="in-mode-flex">Linh hoạt</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="f-group">
+            <label>Lịch học bạn có thể học được (chọn 1 hoặc nhiều) <span class="req">*</span></label>
+            <div class="slot-pills" id="in-slot-pills"></div>
+            <span class="f-err" data-slot-err>Vui lòng chọn ít nhất 1 khung lịch học phù hợp.</span>
+          </div>
+
+          <div class="f-group">
+            <label for="in-note">Ghi chú thêm / Mục tiêu học</label>
+            <textarea id="in-note" name="note" rows="2" class="f-control" placeholder="VD: Mình muốn bắt đầu từ đầu, mục tiêu thi TOPIK I giữa năm 2027..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-cta btn-lg" style="width:100%;">
+            Gửi đăng ký giữ chỗ ngay →
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDENT TESTIMONIALS (BKE 2-column layout) -->
+  <section class="section" id="cam-nhan">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Phản hồi thực tế (Mẫu minh họa)</div>
+        <h2 class="sec-title">Học viên nói về các khóa học tại Yena</h2>
+      </div>
+      <div class="testi-grid" id="testi-grid"></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section--hub" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <div class="sec-kicker">Giải đáp nhanh</div>
+        <h2 class="sec-title">Câu hỏi thường gặp khi ghi danh 2027</h2>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </div>
+  </section>
+
+  <!-- DARK NAVY FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <img src="assets/yena-logo-light.png" alt="Yena Language Center" class="footer__logo" />
+          <p style="margin:0; font-size:13.5px; color:rgba(255,255,255,0.68);">
+            Trung tâm Ngoại ngữ Yena — Đào tạo Tiếng Anh Giao Tiếp, Tiếng Hàn TOPIK và Tiếng Trung HSK theo mô hình lớp sĩ số nhỏ, thực hành chuyên sâu.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Khóa học 2027</h4>
+          <ul class="footer__links">
+            <li><a href="#lich-khai-giang" data-jump-filter="en">Tiếng Anh Giao Tiếp &amp; Pre-IELTS</a></li>
+            <li><a href="#lich-khai-giang" data-jump-filter="kr">Tiếng Hàn Sơ cấp &amp; TOPIK I–II</a></li>
+            <li><a href="#lich-khai-giang" data-jump-filter="cn">Tiếng Trung HSK 1–4 &amp; Thương mại</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Hỗ trợ học viên</h4>
+          <ul class="footer__links">
+            <li><a href="#dang-ky">Đăng ký giữ chỗ trực tuyến</a></li>
+            <li><a href="#giang-vien">Đội ngũ giảng viên</a></li>
+            <li><a href="#faq">Câu hỏi thường gặp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer__heading">Liên hệ tuyển sinh</h4>
+          <ul class="footer__links" id="footer-contact"></ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2027 Yena Language Center. Dữ liệu hiển thị hiện tại là giả định để xem trước giao diện.</span>
+        <button type="button" class="demo-sheet-btn" id="open-demo-sheet-btn">
+          📊 Xem dữ liệu đăng ký thử (Demo Sheet)
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING CONTACT STACK (Right Edge — Zalo / Call / Quick Reg) -->
+  <div class="float-contact" aria-label="Liên hệ nhanh">
+    <a href="https://zalo.me/0901234567" target="_blank" rel="noopener" class="float-btn float-btn--zalo" id="float-zalo" title="Chat Zalo tư vấn">Zalo</a>
+    <a href="tel:0901234567" class="float-btn float-btn--call" id="float-call" title="Gọi Hotline Yena">📞</a>
+    <a href="#dang-ky" class="float-btn float-btn--reg" title="Đăng ký giữ chỗ">✎</a>
+  </div>
+
+  <!-- MODAL 1: COURSE DETAILS -->
+  <div class="modal-backdrop" id="course-detail-modal" role="dialog" aria-modal="true">
+    <div class="modal">
+      <button type="button" class="modal__close" data-close-modal="course-detail-modal" aria-label="Đóng">×</button>
+      <div id="course-detail-content"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: INSTRUCTOR SPLIT BIO (BKE-style) -->
+  <div class="modal-backdrop" id="instructor-modal" role="dialog" aria-modal="true">
+    <div class="modal modal--split">
+      <button type="button" class="modal__close" data-close-modal="instructor-modal" aria-label="Đóng">×</button>
+      <div class="inst-modal-grid" id="instructor-modal-content"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: QUICK REGISTER POPUP (When clicking "Giữ chỗ ->" on any class card) -->
+  <div class="modal-backdrop" id="quick-reg-modal" role="dialog" aria-modal="true">
+    <div class="modal">
+      <button type="button" class="modal__close" data-close-modal="quick-reg-modal" aria-label="Đóng">×</button>
+      <div style="margin-bottom:16px;">
+        <span class="yena-dots" aria-hidden="true">
+          <span class="d-cyan"></span><span class="d-gold"></span><span class="d-coral"></span>
+        </span>
+        <h3 style="margin:8px 0 4px; font-size:20px; color:var(--yena-navy);">Giữ chỗ khóa học 2027</h3>
+        <p style="margin:0; font-size:13.5px; color:var(--ink-2);">Thông tin sẽ được gửi thẳng về Google Sheets của Yena để tư vấn viên liên hệ giữ suất ưu đãi.</p>
+      </div>
+
+      <form id="modal-registration-form" data-reg-form novalidate>
+        <div class="form-row-2">
+          <div class="f-group">
+            <label for="md-fullName">Họ và tên <span class="req">*</span></label>
+            <input type="text" id="md-fullName" name="fullName" class="f-control" placeholder="VD: Nguyễn Minh Khôi" required />
+            <span class="f-err">Vui lòng nhập họ và tên.</span>
+          </div>
+          <div class="f-group">
+            <label for="md-phone">Số điện thoại / Zalo <span class="req">*</span></label>
+            <input type="tel" id="md-phone" name="phone" class="f-control" placeholder="VD: 0912 345 678" required />
+            <span class="f-err">Vui lòng nhập SĐT hợp lệ (10 số).</span>
+          </div>
+        </div>
+
+        <div class="f-group">
+          <label for="md-course">Khóa học đăng ký <span class="req">*</span></label>
+          <select id="md-course" name="course" class="f-control" required></select>
+          <span class="f-err">Vui lòng chọn khóa học.</span>
+        </div>
+
+        <div class="f-group">
+          <label for="md-email">Email (không bắt buộc)</label>
+          <input type="email" id="md-email" name="email" class="f-control" placeholder="VD: khoi@gmail.com" />
+        </div>
+
+        <div class="f-group">
+          <label>Hình thức học</label>
+          <div class="mode-pills">
+            <div class="mode-pill">
+              <input type="radio" id="md-mode-off" name="studyMode" value="Học tại lớp (Offline)" checked />
+              <label for="md-mode-off">Tại lớp</label>
+            </div>
+            <div class="mode-pill">
+              <input type="radio" id="md-mode-zoom" name="studyMode" value="Học qua Zoom (Online)" />
+              <label for="md-mode-zoom">Qua Zoom</label>
+            </div>
+            <div class="mode-pill">
+              <input type="radio" id="md-mode-flex" name="studyMode" value="Linh hoạt cả hai" />
+              <label for="md-mode-flex">Linh hoạt</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="f-group">
+          <label>Lịch học có thể tham gia <span class="req">*</span></label>
+          <div class="slot-pills" id="md-slot-pills"></div>
+          <span class="f-err" data-slot-err>Vui lòng chọn ít nhất 1 khung lịch học.</span>
+        </div>
+
+        <div class="f-group">
+          <label for="md-note">Ghi chú thêm</label>
+          <input type="text" id="md-note" name="note" class="f-control" placeholder="VD: Mình chưa biết gì, muốn test đầu vào..." />
+        </div>
+
+        <button type="submit" class="btn btn-cta btn-lg" style="width:100%;">Xác nhận giữ chỗ →</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 4: SUCCESS -->
+  <div class="modal-backdrop" id="success-modal" role="dialog" aria-modal="true">
+    <div class="modal">
+      <button type="button" class="modal__close" data-close-modal="success-modal" aria-label="Đóng">×</button>
+      <div style="width:56px;height:56px;border-radius:50%;background:#E8F9EE;color:#167942;font-size:26px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 12px;">✓</div>
+      <h3 style="text-align:center;margin:0 0 6px;font-size:21px;color:var(--yena-navy);">Đăng ký giữ chỗ thành công!</h3>
+      <p style="text-align:center;margin:0;font-size:13.5px;color:var(--ink-2);">Yena đã ghi nhận thông tin và sẽ liên hệ qua SĐT/Zalo trong thời gian sớm nhất.</p>
+      <div class="summary-box" id="success-summary"></div>
+      <div id="demo-mode-note" style="background:var(--yena-gold-soft);border:1px solid rgba(222,201,108,0.5);border-radius:11px;padding:11px 13px;font-size:12.5px;color:var(--yena-gold-dark);margin-bottom:16px;">
+        <strong>Chế độ Demo:</strong> Dữ liệu đã lưu tạm trên trình duyệt để bạn xem thử. Khi dán URL Google Apps Script vào <code>js/config.js</code>, dữ liệu sẽ đổ trực tiếp vào Google Sheets.
+      </div>
+      <div style="display:flex;gap:10px;justify-content:center;">
+        <button type="button" class="btn btn-outline btn-sm" id="view-sheet-from-success">Xem bảng dữ liệu Demo</button>
+        <button type="button" class="btn btn-navy btn-sm" data-close-modal="success-modal">Đóng lại</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 5: DEMO GOOGLE SHEET VIEWER -->
+  <div class="modal-backdrop" id="demo-sheet-modal" role="dialog" aria-modal="true">
+    <div class="modal modal--wide">
+      <button type="button" class="modal__close" data-close-modal="demo-sheet-modal" aria-label="Đóng">×</button>
+      <h3 style="margin:0 0 6px;font-size:20px;color:var(--yena-navy);">Mô phỏng dữ liệu gửi về Google Sheets</h3>
+      <p style="margin:0 0 14px;font-size:13.5px;color:var(--ink-2);">
+        Cấu trúc các cột khớp 100% với mã <code>google-apps-script/Code.gs</code>. Xem <code>HUONG_DAN_GOOGLE_SHEET.md</code> để kết nối Google Sheet thật trong 5 phút.
+      </p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px;">
+        <button type="button" class="btn btn-navy btn-sm" id="export-csv-btn">⬇ Tải file CSV</button>
+        <button type="button" class="btn btn-outline btn-sm" id="clear-demo-btn">Xóa dữ liệu thử</button>
+      </div>
+      <div style="overflow-x:auto;">
+        <table class="demo-table">
+          <thead>
+            <tr>
+              <th>Thời gian</th>
+              <th>Họ và tên</th>
+              <th>Số điện thoại</th>
+              <th>Email</th>
+              <th>Khóa học đăng ký</th>
+              <th>Hình thức</th>
+              <th>Lịch học có thể học</th>
+              <th>Ghi chú</th>
+            </tr>
+          </thead>
+          <tbody id="demo-sheet-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
