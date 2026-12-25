@@ -13,7 +13,7 @@ window.YENA_CONFIG = {
    * Dán URL Web App từ Google Apps Script (kết thúc bằng /exec) vào đây.
    * Để trống '' để chạy Chế độ Demo (lưu tạm trên trình duyệt & xem bảng mô phỏng).
    */
-  GOOGLE_SHEET_WEBHOOK_URL: '',
+  GOOGLE_SHEET_WEBHOOK_URL: 'https://script.google.com/macros/s/AKfycbymm0r-gQ6Xaycyg4ka3xD0GdrHFZrTroF_mYAAFGTDF3R4nO2W0AxMZjkHRQQOzv2v/exec',
 
   /**
    * 2. THÔNG TIN TRUNG TÂM (GIẢ ĐỊNH — CHỈNH SỬA SAU)
