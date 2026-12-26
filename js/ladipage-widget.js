@@ -5,7 +5,7 @@
  * Nhúng 1 dòng vào khối HTML hoặc Mã JavaScript trên LadiPage:
  *
  *   <div id="yena-lich-2027" data-mode="embed"></div>
- *   <script src="https://TEN-GITHUB.github.io/TEN-REPO/js/ladipage-widget.js"></script>
+ *   <script src="https://hientran411.github.io/yena-lich-2027/js/ladipage-widget.js"></script>
  *
  * Các giá trị data-mode hỗ trợ:
  *   - "embed" (mặc định): Ẩn Header & Footer của Yena để khớp đẹp vào khung LadiPage của bạn
