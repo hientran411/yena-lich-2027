@@ -137,9 +137,13 @@
     `;
 
     const pill = $('#sheet-status-pill');
+    const demoFooterBtn = $('#open-demo-sheet-btn');
     if (isGoogleSheetConnected()) {
       pill.classList.add('is-connected');
-      pill.textContent = '● Đã kết nối Google Sheets';
+      pill.textContent = '● Đang nhận đăng ký trực tuyến';
+      pill.style.cursor = 'default';
+      pill.title = 'Thông tin đăng ký được gửi trực tiếp về hệ thống Yena';
+      if (demoFooterBtn) demoFooterBtn.classList.add('is-hidden');
     } else {
       pill.textContent = '● Chế độ Demo (Xem bảng lưu)';
     }
@@ -891,7 +895,9 @@
     $$('form[data-reg-form]').forEach((f) => f.addEventListener('submit', handleFormSubmit));
 
     const openSheet = () => { renderDemoSheet(); openModal('demo-sheet-modal'); };
-    $('#sheet-status-pill').addEventListener('click', openSheet);
+    if (!isGoogleSheetConnected()) {
+      $('#sheet-status-pill').addEventListener('click', openSheet);
+    }
     $('#open-demo-sheet-btn').addEventListener('click', openSheet);
     $('#view-sheet-from-success').addEventListener('click', () => {
       closeModal('success-modal');
