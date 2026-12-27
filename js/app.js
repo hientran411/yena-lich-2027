@@ -541,19 +541,37 @@
   }
 
   function renderTestimonialsAndFaqs() {
+    if (cfg.GOOGLE_MAPS_INFO) {
+      const gm = cfg.GOOGLE_MAPS_INFO;
+      const summaryEl = $('#gmaps-summary');
+      if (summaryEl) {
+        summaryEl.innerHTML = `
+          <span class="gmaps-summary__score">${esc(gm.rating)}</span>
+          <span class="gmaps-summary__stars" aria-label="5 sao">★★★★★</span>
+          <span style="color:var(--ink-2);"><strong>${esc(gm.totalReviews)} đánh giá</strong> trên Google Maps</span>
+        `;
+      }
+      const moreLink = $('#gmaps-more-link');
+      if (moreLink) {
+        moreLink.href = gm.url;
+        moreLink.textContent = `Xem tất cả ${gm.totalReviews} đánh giá trên Google Maps →`;
+      }
+    }
+
     $('#testi-grid').innerHTML = cfg.TESTIMONIALS.map(
       (t) => `
       <article class="testi-card">
         <div class="testi-top">
-          <span class="testi-quote-mark">“</span>
+          <span class="gmaps-badge">✓ Google Maps</span>
           <span class="testi-stars" aria-label="5 sao">★★★★★</span>
         </div>
         <p class="testi-text">${esc(t.quote)}</p>
+        ${t.translation ? `<p class="testi-translation">${esc(t.translation)}</p>` : ''}
         <div class="testi-author">
           <div class="testi-avatar" style="background:${t.avatarBg};color:${t.avatarColor};">${esc(t.initials)}</div>
           <div>
             <div style="font-weight:800;font-size:14px;color:var(--yena-navy);">${esc(t.name)}</div>
-            <div style="font-size:12.5px;color:var(--ink-muted);">${esc(t.course)}</div>
+            <div style="font-size:12.5px;color:var(--ink-muted);">${esc(t.meta || t.course || '')}</div>
           </div>
         </div>
       </article>
@@ -888,9 +906,12 @@
       openQuickRegister(null, 'Cần tư vấn chọn khóa & kiểm tra trình độ')
     );
 
-    $('#side-combo-btn').addEventListener('click', () =>
-      openQuickRegister(null, 'Trọn lộ trình Tiếng Trung H0 – H3 (Ưu đãi 6.000.000đ)')
-    );
+    const sideComboBtn = $('#side-combo-btn');
+    if (sideComboBtn) {
+      sideComboBtn.addEventListener('click', () =>
+        openQuickRegister(null, 'Trọn lộ trình Tiếng Trung H0 – H3 (Ưu đãi 6.000.000đ)')
+      );
+    }
 
     $$('form[data-reg-form]').forEach((f) => f.addEventListener('submit', handleFormSubmit));
 

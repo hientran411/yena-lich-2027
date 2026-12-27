@@ -30,11 +30,11 @@ window.YENA_CONFIG = {
     locationShort: '21 Khu Đồi Trà, Phường Lâm Viên - Đà Lạt',
     addresses: [
       {
-        label: 'Cơ sở 1 (Đà Lạt)',
+        label: 'Cơ sở 1 (Đà Lạt — Đang mở lịch 2027)',
         detail: '21 Khu Đồi Trà, Phường Lâm Viên - Đà Lạt'
       },
       {
-        label: 'Cơ sở 2 (Nha Trang)',
+        label: 'Cơ sở 2 (Nha Trang — Chưa có lịch mới)',
         detail: '100 Hà Thanh, Phường Nha Trang'
       }
     ]
@@ -611,44 +611,71 @@ window.YENA_CONFIG = {
   ],
 
   /**
-   * 8. CẢM NHẬN HỌC VIÊN (Mẫu minh họa — chỉnh sửa sau)
+   * 8. ĐÁNH GIÁ THẬT TỪ GOOGLE MAPS (Trung tâm Ngoại ngữ Yena — 5.0/5 · 49 đánh giá)
    */
+  GOOGLE_MAPS_INFO: {
+    url: 'https://maps.app.goo.gl/MWxtwMTGNHzEFHDWA',
+    rating: '5.0',
+    totalReviews: 49,
+    placeName: 'Trung tâm Ngoại ngữ Yena'
+  },
+
   TESTIMONIALS: [
     {
-      name: 'Nguyễn Minh Anh',
-      course: 'Học viên Tiếng Hàn Seoul 1A – 1B',
+      name: 'Liên Kim',
+      meta: 'Đánh giá trên Google Maps · 5/5 ★',
       avatarBg: '#FDF0F2',
       avatarColor: '#B84354',
-      initials: 'MA',
+      initials: 'LK',
       quote:
-        'Lớp ở Yena ít người nên buổi nào cũng được cô sửa phát âm và luyện nói rất kỹ. Học xong trọn lộ trình Seoul 1A – 1B mình đã tự tin đọc viết Hangul và giao tiếp cơ bản.'
+        'Mình thật sự rất hài lòng khi lựa chọn học tiếng Hàn tại trung tâm. Ban đầu mình cũng nghĩ rằng phải học trong thời gian dài mới có thể đạt được kết quả tốt, nhưng thực tế chỉ sau hơn 1 tháng học tập, mình đã thi đậu TOPIK I. Đây là kết quả khiến mình rất vui và biết ơn trung tâm cũng như các cô giáo đã tận tình hướng dẫn.\n\nHiện tại mình đang được học với cô Như, cô Hiền và cô Trang. Cả ba cô đều rất dễ thương, nhiệt tình, tận tâm và có trách nhiệm với học viên. Nếu bạn đang tìm một nơi để bắt đầu học tiếng Hàn, mình thật sự khuyên bạn nên trải nghiệm trung tâm!'
     },
     {
-      name: 'Trần Quốc Bảo',
-      course: 'Học viên Tiếng Anh TOEIC & Giao tiếp',
+      name: 'Chi Trương',
+      meta: 'Đánh giá trên Google Maps · 5/5 ★',
       avatarBg: '#EAF7F9',
       avatarColor: '#1E7B88',
-      initials: 'QB',
+      initials: 'CT',
       quote:
-        'Học phí theo tháng rất hợp lý cho sinh viên tại Đà Lạt. Cô dạy chắc ngữ pháp và chiến thuật làm bài nên điểm luyện đề của mình tăng rõ rệt sau 2 tháng.'
+        'Mình có trải nghiệm rất tốt tại trung tâm anh ngữ Yena. Thầy cô nhiệt tình, môi trường học vui vẻ và dễ tiếp thu. Sau một thời gian học mình cảm thấy tự tin hơn khi giao tiếp tiếng Anh. Rất đáng để trải nghiệm nha!'
     },
     {
-      name: 'Lê Thảo Vy',
-      course: 'Học viên Tiếng Trung lộ trình H0 – H3',
+      name: '박병욱',
+      meta: 'Đánh giá trên Google Maps · 5/5 ★',
       avatarBg: '#FCF7E3',
       avatarColor: '#9A7914',
-      initials: 'TV',
+      initials: '박',
       quote:
-        'Đăng ký trọn lộ trình H0 – H3 vừa tiết kiệm được 1,5 triệu mà được cô kèm từ Pinyin lên thẳng HSK 3 rất liền mạch, nhớ chữ Hán dễ dàng.'
+        '제 와이프가 이곳을 다니고 있습니다. 선생님들이 너무 잘 가르쳐줘서 한국어 시험을 3개월만에 높은 점수로 합격할수 있었어요. 감사합니다. 한국어 공부는 이곳에서 시작해보세요. 후회하지 않을꺼예요 ^^',
+      translation:
+        'Dịch: “Vợ tôi hiện đang theo học ở đây. Các thầy cô dạy rất giỏi, nhờ vậy mà cô ấy đã thi đậu chứng chỉ tiếng Hàn với điểm cao chỉ trong ba tháng. Cảm ơn các thầy cô. Hãy thử bắt đầu học tiếng Hàn ở đây nhé. Các bạn sẽ không hối hận đâu.”'
     },
     {
-      name: 'Chị Thu Hà',
-      course: 'Phụ huynh bé lớp Trung Kid cuối tuần',
+      name: 'Trần Nguyễn Thị Lộc',
+      meta: 'Đánh giá trên Google Maps · 5/5 ★',
       avatarBg: '#EEF2F8',
       avatarColor: '#1F2944',
-      initials: 'TH',
+      initials: 'TL',
       quote:
-        'Lớp Trung Kid cuối tuần tại Khu Đồi Trà rất gần nhà, cô Yến Nhi dạy gần gũi nên cuối tuần nào bé cũng háo hức đòi đi học tiếng Trung.'
+        'Trung tâm Ngoại ngữ Yena là trung tâm có chất lượng giảng dạy, đào tạo xuất sắc, thầy cô nhiệt tình, tận tâm ngay từ khâu tư vấn đến cách giảng dạy, học sinh có thể thoải mái đặt câu hỏi và được giải đáp thắc mắc ngay tại buổi học. Môi trường học tập rất tốt.'
+    },
+    {
+      name: 'mtrinh',
+      meta: 'Đánh giá trên Google Maps · 5/5 ★',
+      avatarBg: '#FDF0F2',
+      avatarColor: '#B84354',
+      initials: 'MT',
+      quote:
+        'Môi trường học tập bên trung tâm vui vẻ, năng động, các giảng viên không chỉ dạy những bài giảng vô cùng chất lượng mà còn thường xuyên tạo không khí cho lớp khiến học viên như em cảm thấy thoải mái. Thật sự mỗi ngày đến trung tâm Yena là một niềm vui =))))))))'
+    },
+    {
+      name: 'Anh Thư',
+      meta: 'Đánh giá trên Google Maps · 5/5 ★',
+      avatarBg: '#EAF7F9',
+      avatarColor: '#1E7B88',
+      initials: 'AT',
+      quote:
+        'Trung tâm có lộ trình học tập rõ ràng hiệu quả, giảng viên tận tâm thân thiện, môi trường năng động sáng tạo.'
     }
   ],
 
@@ -658,7 +685,7 @@ window.YENA_CONFIG = {
   FAQS: [
     {
       q: 'Các lớp học trực tiếp tại địa chỉ nào?',
-      a: 'Hệ thống Yena Language Center có 2 cơ sở: CS1 tại 21 Khu Đồi Trà, Phường Lâm Viên - Đà Lạt (địa điểm áp dụng lịch khai giảng trên) và CS2 tại 100 Hà Thanh, Phường Nha Trang.'
+      a: 'Lịch khai giảng đầu năm 2027 hiện áp dụng trực tiếp (Offline) tại CS1: 21 Khu Đồi Trà, Phường Lâm Viên - Đà Lạt (CS2 tại 100 Hà Thanh, Phường Nha Trang hiện chưa có lịch khai giảng mới). Học viên ở xa có thể chọn mục "Online" khi đăng ký để được tư vấn xếp lớp.'
     },
     {
       q: 'Điều kiện để nhận mức học phí ưu đãi là gì?',
