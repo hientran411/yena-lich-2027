@@ -1629,7 +1629,55 @@ button, input, select, textarea { font-family: inherit; }
   margin: 0;
   font-size: 14.5px;
   color: var(--ink-2);
+  white-space: pre-line;
   flex: 1;
+}
+
+.testi-translation {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--bg-hub);
+  border-left: 3px solid var(--yena-gold);
+  font-size: 13px;
+  color: var(--ink-2);
+}
+
+.gmaps-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  padding: 8px 18px;
+  border-radius: var(--r-pill);
+  background: #FFFFFF;
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-card);
+  font-size: 14px;
+  color: var(--yena-navy);
+}
+
+.gmaps-summary__score {
+  font-size: 17px;
+  font-weight: 800;
+  color: var(--yena-navy);
+}
+
+.gmaps-summary__stars {
+  color: #F4A623;
+  letter-spacing: 1.5px;
+}
+
+.gmaps-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #1A73E8;
+  background: #EBF3FE;
+  padding: 3px 9px;
+  border-radius: var(--r-pill);
 }
 
 .testi-author {
@@ -1975,7 +2023,7 @@ body.is-embed-hub .schedule-hub {
   .side-stack {
     grid-column: 1 / -1;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
   }
 }
 
